@@ -13,11 +13,25 @@ int main(){
         freq[i]=0;
     }
 
-    for (int i = 0; i < n-1; i++)
+    // set all the index value 0
+    for (int i = 0; i < n-1; i++) 
     {
         scanf("%d",&arr[i]);
         freq[arr[i]]++;
     }
+
+    int ans = 0;
+
+    for (int i = 1; i < n+1; i++) // loop execute n+1 time according to freq array
+    {
+        if (freq[i]==0) // if freq is equal 0 then go to into the if statement 
+        {
+            ans=i; // set that value into ans and then break
+            break;
+        }
     
+    }
+    printf("%d\n",ans); // print the ans
     
+    return 0;
 }
