@@ -7,4 +7,10 @@ int main(){
 
     int arr[n-1];
     int freq[n+1]; 
+
+    for (int i = 0; i < n-1; i++)
+    {
+        freq[i]=0;
+    }
+    
 }
