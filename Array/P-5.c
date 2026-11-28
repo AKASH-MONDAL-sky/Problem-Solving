@@ -12,5 +12,12 @@ int main(){
     {
         freq[i]=0;
     }
+
+    for (int i = 0; i < n-1; i++)
+    {
+        scanf("%d",&arr[i]);
+        freq[arr[i]]++;
+    }
+    
     
 }
